@@ -14,7 +14,3 @@ A minimal test mod that proves we can safely execute code on Unity's main thread
 - **`MainThreadDispatcher`** — subscribes to `Application.logMessageReceived` to grab Unity's `SynchronizationContext` from a real main-thread callback. Tasks posted before the context is captured are queued and flushed once it's ready.
 - **`Bootstrap.Init()`** — entry point called by the injector. Posts a task that creates the test `GameObject`.
 - **`TestModLog`** — simple thread-safe file logger (writes to `%TEMP%\TestMod-MainThreadTest.txt`).
-
-## Output
-
-On success the log ends with:
